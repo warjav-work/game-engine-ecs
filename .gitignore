@@ -1,0 +1,10 @@
+# Java
+/backend/target/
+/backend/.classpath
+/backend/.project
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
